@@ -207,6 +207,7 @@ Total deals: 258
 | 🤙 | [CSVtoSheets](https://csvtosheets.com/?utm_source=bf) | A tiny macOS app: Double-Click Any CSV Opens in Google Sheets! | Code: **BLACKFRIDAY25** 30% OFF Lifetime license-key
 | ✍️ | [BoloForms](https://boloforms.com/?utm_source=bf) | The eSignature Platform for Small Businesses - Unlimited signatures, templates, forms, and team members. One fixed price. No extra charges, ever. | Code: **BFCMXBOLO25** 25% OFF LifeTime.
 | 🛠️ | [UtilBolt](https://www.utilbolt.com/black-friday) | Black Friday Super Bundle: 115+ productivity & developer tools. One-time payment. Lifetime access to 4 tools + 1 year UnifyMe + free ChromePilot quarterly plan. | 82% OFF at $129 (was $705)
+| 🧩 | [Taskade](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a hosted app. Taskade EVE agents and automations run in the workspace. Web, Mac, iOS, and Android. | **CYBER** — 30% off the first invoice on yearly plans for new subscribers (Max monthly qualifies). Through Dec 31, 2026. |
 
 ⬆️ | [Go to Top](#table-of-contents)
 
